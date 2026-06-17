@@ -1,0 +1,9 @@
+# Generated reports
+cache_report.html
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
